@@ -1,0 +1,1 @@
+{"model":"whisper","language":"en","audio":"a.wav","artifacts":[{"id":"c1","kind":"codes","payload":"AAECAwQF","meta":{"rate":24000,"ok":true,"name":"x"}},{"id":"c2","kind":"embedding","payload":"data:application/octet-stream;base64,AAAA"}],"style_tags":{"mood":"calm"},"duration_sec":3.5,"seed":42}

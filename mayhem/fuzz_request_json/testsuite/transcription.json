@@ -1,0 +1,1 @@
+{"model":"whisper-tiny","file":"clip.wav","language":"de","prompt":"names","response_format":"verbose_json","temperature":0,"timestamp_granularities":["word","segment"],"chunking_strategy":{"type":"server_vad","silence_duration_ms":500},"stream":true}

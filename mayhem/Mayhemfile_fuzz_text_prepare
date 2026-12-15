@@ -1,0 +1,11 @@
+project: savantenvs/audio.cpp
+target: fuzz_text_prepare
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_text_prepare/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_text_prepare
+    libfuzzer: true
+    timeout: 5

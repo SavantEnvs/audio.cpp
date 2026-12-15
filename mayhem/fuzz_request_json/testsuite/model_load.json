@@ -1,0 +1,1 @@
+{"id":"m1","family":"kokoro","path":"models/kokoro.gguf","backend":"cpu","threads":4,"lazy":true,"options":{"voice":"af"},"busy_timeout_ms":1000}

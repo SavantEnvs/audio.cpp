@@ -1,0 +1,7 @@
+model:
+  name: x
+  layers: [1, 2]
+  opts:
+    - a: 1
+    - b: "q"
+flag: true
