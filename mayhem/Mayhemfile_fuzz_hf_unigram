@@ -1,0 +1,11 @@
+project: savantenvs/audio.cpp
+target: fuzz_hf_unigram
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_hf_unigram/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_hf_unigram
+    libfuzzer: true
+    timeout: 5

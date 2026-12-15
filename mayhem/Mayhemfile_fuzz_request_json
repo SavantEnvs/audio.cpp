@@ -1,0 +1,11 @@
+project: savantenvs/audio.cpp
+target: fuzz_request_json
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_request_json/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_request_json
+    libfuzzer: true
+    timeout: 5

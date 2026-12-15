@@ -1,0 +1,11 @@
+project: savantenvs/audio.cpp
+target: fuzz_midi_file
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_midi_file/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_midi_file
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,2 @@
+{ // comment
+ "a": [1, 2.5e3, true, null, "s\u00e9"], /* block */ "b": {"c": -0} }
